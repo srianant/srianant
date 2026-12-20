@@ -4,7 +4,7 @@
 
 ---
 
-## 🔐 Active Project — OpenObscure
+## 🔐 Project — OpenObscure
 
 > **On-device privacy firewall for AI agents** — intercepts LLM prompts and responses in real time, encrypts PII with FF1 Format-Preserving Encryption, and scans every LLM response for manipulation via a cognitive firewall. Zero cloud dependency. Designed for Enchanted, RikkaHub, and any OpenAI-compatible AI agent.
 
