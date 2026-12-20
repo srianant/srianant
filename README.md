@@ -30,6 +30,26 @@
 📄 [Read the launch article](https://medium.com/@srini.anant/your-ai-agent-is-leaking-your-data-we-built-a-privacy-firewall-to-stop-it-cc5ea27d2589) 
 🌐 [Landing page](https://openobscure.ai)
 :octocat: [**OpenObscure**](https://github.com/openobscure/openobscure)
+
+---
+
+## 🔬 Research — Activation Steering for Privacy
+
+> **Four Checks before Deploying a Steering Vector: Pipeline Artifacts in Activation Steering for Privacy**
+> Accepted at the Deployable AI (DAI) Workshop, AAAI 2027 · with Mohammed Abraar, Raj Dandekar, Rajat Dandekar and Sreedath Panat (Vizuara AI Labs)
+
+We built an activation-steering pipeline to suppress addresses, names and phone numbers on Llama-3.2-1B, Llama-3.1-8B and Qwen3-8B-Base. It reported a clean result in almost every cell. Audited under protocols written before each run, that result decomposed into four pipeline artifacts, and each one gives a check to run before deploying a steering vector:
+
+| # | Check | Artifact it catches |
+|---|---|---|
+| 1 | Exclude the first-token (BOS) position when pooling activations, and re-measure | Masked-mean vectors on Llama dominated by the BOS state |
+| 2 | Require a coherence condition in the layer-selection gate | Repetition loops scoring as perfect suppression |
+| 3 | Recompute every deployed vector from its activation cache | Deployed vectors that were not the vectors the sweep ranked |
+| 4 | Report the fraction of degenerate output beside every evaluator score | A toxicity classifier scoring a loop as readily as a sentence |
+
+📄 [Paper (PDF)](https://github.com/srianant/privacy_steering/blob/main/paper/aaai/main.pdf) ·
+💻 [Code, committed protocols and results](https://github.com/srianant/privacy_steering)
+
 ---
 
 ## 🗂️ Legacy Research Projects
